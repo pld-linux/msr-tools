@@ -5,8 +5,10 @@ Version:	1.3
 Release:	1
 License:	GPL v2+
 Group:		Applications/System
+#Source0Download: https://github.com/intel/msr-tools/tags
 Source0:	https://github.com/intel/msr-tools/archive/%{name}-%{version}/%{name}-%{version}.tar.gz
 # Source0-md5:	649a093ba55fbbb5cc0fa64b995667e0
+URL:		https://github.com/intel/msr-tools
 ExclusiveArch:	%{ix86} %{x8664} x32
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
